@@ -435,3 +435,6 @@ CLAUDE.local.md
 
 # MFBT test result logs
 mfbt/zmij/test/output
+
+# Leafole local build logs
+/obj-leafole-build*.log

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80" role="img" aria-label="Leafole Browser">
+  <style>
+    .word { font: 700 44px 'Segoe UI', Arial, sans-serif; fill: #1f4d3a; }
+    .sub  { font: 500 14px 'Segoe UI', Arial, sans-serif; fill: #4f6f60; letter-spacing: 2px; }
+  </style>
+  <g transform="translate(0,6)">
+    <rect x="4" y="6" width="56" height="56" rx="16" fill="#2f7a59"/>
+    <path d="M32 16 C22 24 18 34 19 44 C20 52 26 56 32 56 C38 56 44 52 45 44 C46 34 42 24 32 16 Z" fill="#f4f8f4"/>
+    <path d="M32 24 L32 50" stroke="#2f7a59" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text class="word" x="74" y="46">Leafole</text>
+  <text class="sub" x="76" y="66">BROWSER</text>
+</svg>

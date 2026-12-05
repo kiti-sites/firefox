@@ -1,0 +1,14 @@
+# Leafole Browser (M0/M1) mozconfig
+# Usage (PowerShell): $env:MOZCONFIG = "$PWD\browser\branding\leafole\mozconfig.leafole"
+# Usage (cmd):        set MOZCONFIG=%CD%\browser\branding\leafole\mozconfig.leafole
+
+# Application / branding
+ac_add_options --with-branding=browser/branding/leafole
+# Note: --with-app-basename=Leafole is omitted for artifact builds because
+# prebuilt binaries are named firefox.exe; enable for full builds.
+
+# Faster dev builds (UI/branding milestone). Use a full build for release.
+ac_add_options --enable-artifact-builds
+
+# Keep objdir separate
+mk_add_options MOZ_OBJDIR=@TOPSRCDIR@/obj-leafole
